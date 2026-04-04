@@ -65,7 +65,7 @@
     "identity-obj-proxy": "^3.0.0",
     "jest-axe": "^6.0.1",
     "mini-css-extract-plugin": "^2.7.6",
-    "postcss": "^8.4.23",
+    "postcss": "^8.4.31",
     "postcss-loader": "^6.2.1",
     "postcss-preset-env": "^7.8.3",
     "style-dictionary": "^3.8.0",
@@ -73,7 +73,7 @@
     "ts-loader": "^9.4.3",
     "typed-css-modules": "^0.7.2",
     "typescript-plugin-css-modules": "^3.4.0",
-    "webpack": "^5.84.1",
+    "webpack": "^5.104.1",
     "webpack-cli": "^4.10.0"
   },
   "peerDependencies": {
