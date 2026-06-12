@@ -65,7 +65,7 @@
     "identity-obj-proxy": "^3.0.0",
     "jest-axe": "^6.0.1",
     "mini-css-extract-plugin": "^2.7.6",
-    "postcss": "^8.4.23",
+    "postcss": "^8.5.10",
     "postcss-loader": "^6.2.1",
     "postcss-preset-env": "^7.8.3",
     "style-dictionary": "^3.8.0",
